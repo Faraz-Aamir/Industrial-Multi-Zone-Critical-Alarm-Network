@@ -43,8 +43,6 @@
 - [Troubleshooting](#-troubleshooting)
 - [Documentation](#-documentation)
 - [Course Information](#-course-information)
-- [License](#-license)
-- [Acknowledgments](#-acknowledgments)
 
 ---
 
