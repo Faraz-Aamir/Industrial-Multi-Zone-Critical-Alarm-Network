@@ -100,8 +100,7 @@ If you've simulated this circuit in any of the above tools, consider contributin
 2. Place it in this `simulation/` directory with a clear name:
    - `alarm_network_proteus.DSN`
    - `alarm_network_logisim.circ`
-3. Include a screenshot of the working simulation in `assets/`
-4. Submit a Pull Request
+3. Submit a Pull Request
 
 See [CONTRIBUTING.md](../CONTRIBUTING.md) for full contribution guidelines.
 

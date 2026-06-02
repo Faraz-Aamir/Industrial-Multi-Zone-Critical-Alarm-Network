@@ -20,11 +20,6 @@ Thank you for your interest in contributing to this project! Whether you're a fe
 - Share Tinkercad circuit links
 - Add waveform screenshots from oscilloscope simulations
 
-### 📸 Add Circuit Photos
-- Share photos of your physical build
-- Contribute oscilloscope captures of the NE555 output
-- Add annotated breadboard layout photos
-
 ### 💡 Suggest Improvements
 - Propose circuit modifications or enhancements
 - Suggest alternative components for different regions
@@ -59,18 +54,16 @@ Thank you for your interest in contributing to this project! Whether you're a fe
 Follow the [Conventional Commits](https://www.conventionalcommits.org/) format:
 - `docs:` — Documentation changes
 - `fix:` — Bug fixes in documentation or diagrams
-- `feat:` — New features (simulations, photos, translations)
+- `feat:` — New features (simulations, translations)
 - `chore:` — Maintenance tasks
 
 ### File Organization
 - Simulation files → `simulation/` directory
-- Images and photos → `assets/` directory
 - Documentation → `docs/` directory
 
 ### Quality Standards
 - Ensure all technical information is accurate
 - Test circuit modifications before submitting
-- Include screenshots or photos when applicable
 - Use proper markdown formatting
 
 ---
