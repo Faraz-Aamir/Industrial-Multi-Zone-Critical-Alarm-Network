@@ -521,23 +521,6 @@ Additional directories:
 | **Key Concepts** | Priority Encoding, Decoding, Astable Multivibrator, SIEM |
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-You are free to use, modify, and distribute this project for educational purposes.
-
----
-
-## 🙏 Acknowledgments
-
-- **DLD Lab Instructors** — For designing a project that bridges digital electronics and cybersecurity
-- **Texas Instruments** — For the 74LS-series datasheets that made this implementation possible
-- The open-source hardware community for inspiration and knowledge sharing
-
----
-
 <p align="center">
   <img src="https://img.shields.io/badge/Built_With-Hardware_❤️-FF4500?style=for-the-badge" alt="Built with Hardware"/>
 </p>
